@@ -37,13 +37,13 @@ Curso: `~/projetos/empresas-2027-v62` (formato-curso-v6, ediçêo 6.2, `"glossar
 
 ## Verificaçêo (numa cópia isolada — nunca monte no repositório real)
 ```bash
-S=$(mktemp -d); cp -r ~/projetos/empresas-2027-v62/{aulas,assets,curso.json,landing.html} $S/
+S=$(mktemp -d); cp -r ~/projetos/arckhe-empresas-2027-v62/{aulas,assets,curso.json,landing.html} $S/
 # no curso.json da cópia, deixe só suas aulas num módulo: "modulos":[{"titulo":"M","resumo":"x","aulas":[N,…]}]
 # se assets/img/aula-N.webp ainda nêo existir na cópia, crie um placeholder 1280x720 (PIL) SÓ na cópia
 python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py $S
 node ~/.claude/skills/formato-curso-v6/scripts/auditar-curso.cjs $S/curso.html
 ```
 Meta: cada aula ≥9/10 e sem falha nos critérios 7, 8 e 10. Faça também o leitor simulado (`references/TESTE-HUMANO.md` §1) e corrija.
-Copie de volta para `~/projetos/empresas-2027-v62/aulas/` **só** os seus `aula-N.html`. Nêo toque em `assets/img/`, `curso.json` nem em outras aulas. Nêo faça commit.
+Copie de volta para `~/projetos/arckhe-empresas-2027-v62/aulas/` **só** os seus `aula-N.html`. Nêo toque em `assets/img/`, `curso.json` nem em outras aulas. Nêo faça commit.
 
 Relate: nota do auditor por aula, o que corrigiu e qualquer dúvida de conteúdo.
