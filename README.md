@@ -1,29 +1,18 @@
-# Empresas de 2027 v6.2 ê¢â¬â Pessoas, processos e agentes
+[![arckhe-empresas-2027-v62 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Empresas de 2027 v6.2 — Pessoas, processos e agentes
 
+Curso ARCKHÉ AI (formato v6.2, iniciante 30+): começa pelo que a Anthropic faz com as pessoas e com a própria IA (talentos, propósito, a constituição do Claude) e chega ao que as empresas de sucesso vão fazer em 2027 na gestão de pessoas, processos e agentes. 3 módulos, 9 aulas de uns 15 minutos, prática no chat de IA que você já usa.
 
-Curso ARCKHê (formato v6.2, iniciante 30+): comeêÂ§a pelo que a Anthropic faz com as pessoas e com a prêÂ³pria IA (talentos, propêÂ³sito, a constituiêÂ§êÂ£o do Claude) e chega ao que as empresas de sucesso vêÂ£o fazer em 2027 na gestêÂ£o de pessoas, processos e agentes. 3 mêÂ³dulos, 9 aulas de uns 15 minutos, prêÂ¡tica no chat de IA que vocêÂª jêÂ¡ usa.
+- Curso: https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/
+- Vídeo do mesmo tema: https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/empresas-2027/videos/
 
-- Curso: https://linnoff88-dev.github.io/
-- VêÂ­deo do mesmo tema: https://linnoff88-dev.github.io/
+Aulas em `aulas/aula-N.html`; `curso.html` é montado (`montar-curso.py` da skill formato-curso-v6) e auditado (`auditar-curso.cjs`, todas 10/10; `testar-motor.cjs`, 26/26). Fonte e currículo em `context/`.
 
-Aulas em `aulas/aula-N.html`; `curso.html` êÂ© montado (`montar-curso.py` da skill formato-curso-v6) e auditado (`auditar-curso.cjs`, todas 10/10; `testar-motor.cjs`, 26/26). Fonte e currêÂ­culo em `context/`.
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62).
 
-ConteêÂºdo aberto e gratuito do [ARCKHê AI](https://ARCKHê AI).
+## Mais no ARCKHÉ AI
 
-## Mais no ARCKHê AI
-
-- [Ficha deste curso](https://www.ARCKHê AI/cursos/321-empresas-de-2027-v6-2-pessoas-processos-e-agentes/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/cursos/321-empresas-de-2027-v6-2-pessoas-processos-e-agentes/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/cursos/)
