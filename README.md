@@ -13,6 +13,6 @@ Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arck
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/cursos/321-empresas-de-2027-v6-2-pessoas-processos-e-agentes/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/)
