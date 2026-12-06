@@ -9,7 +9,7 @@ Curso ARCKHÉ AI (formato v6.2, iniciante 30+): começa pelo que a Anthropic faz
 
 Aulas em `aulas/aula-N.html`; `curso.html` é montado (`montar-curso.py` da skill formato-curso-v6) e auditado (`auditar-curso.cjs`, todas 10/10; `testar-motor.cjs`, 26/26). Fonte e currículo em `context/`.
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresas-2027-v62/).
 
 ## Mais no ARCKHÉ AI
 
